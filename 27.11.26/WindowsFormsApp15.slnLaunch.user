@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "WindowsFormsApp15\\WindowsFormsApp15.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WindowsFormsApp1\\WindowsFormsApp1.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

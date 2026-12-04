@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\govno\\WindowsFormsApp14\\",
+  "WorkspaceRootPath": "E:\\GitHub\\Network Programming\\27.11.2026\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2D2AC576-C352-48C4-8084-71852108ACF1}|WindowsFormsApp14\\WindowsFormsApp14.csproj|e:\\govno\\windowsformsapp14\\windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{2D2AC576-C352-48C4-8084-71852108ACF1}|WindowsFormsApp14\\WindowsFormsApp14.csproj|e:\\github\\network programming\\27.11.2026\\windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{2D2AC576-C352-48C4-8084-71852108ACF1}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -20,9 +20,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "E:\\govno\\WindowsFormsApp14\\WindowsFormsApp14\\Form1.cs",
+              "DocumentMoniker": "E:\\GitHub\\Network Programming\\27.11.2026\\WindowsFormsApp14\\Form1.cs",
               "RelativeDocumentMoniker": "WindowsFormsApp14\\Form1.cs",
-              "ToolTip": "E:\\govno\\WindowsFormsApp14\\WindowsFormsApp14\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "E:\\GitHub\\Network Programming\\27.11.2026\\WindowsFormsApp14\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "WindowsFormsApp14\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T08:01:50.382Z",
