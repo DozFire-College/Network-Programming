@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\govno\\WindowsFormsApp18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F06FD9-D9F1-4459-8843-C3BE2C6F32B2}|WindowsFormsApp18\\WindowsFormsApp18.csproj|e:\\govno\\windowsformsapp18\\windowsformsapp18\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6F06FD9-D9F1-4459-8843-C3BE2C6F32B2}|WindowsFormsApp18\\WindowsFormsApp18.csproj|solutionrelative:windowsformsapp18\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\govno\\WindowsFormsApp18\\WindowsFormsApp18\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp18\\Form1.cs",
+              "ToolTip": "E:\\govno\\WindowsFormsApp18\\WindowsFormsApp18\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsFormsApp18\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:37:16.693Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
